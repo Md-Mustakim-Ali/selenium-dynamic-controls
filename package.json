@@ -1,0 +1,21 @@
+{
+  "name": "selenium-dynamic-controls",
+  "version": "1.0.0",
+  "description": "Selenium WebDriver automated tests for Dynamic Controls on the-internet.herokuapp.com",
+  "scripts": {
+    "test": "mocha test/**/*.test.js --timeout 30000"
+  },
+  "keywords": [
+    "selenium",
+    "selenium-webdriver",
+    "mocha",
+    "automation",
+    "qa"
+  ],
+  "author": "Md Mustakim Ali",
+  "license": "ISC",
+  "devDependencies": {
+    "mocha": "^11.1.0",
+    "selenium-webdriver": "^4.29.0"
+  }
+}
